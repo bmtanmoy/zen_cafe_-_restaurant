@@ -1,0 +1,300 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Zen Cafe &amp; Restaurant | Dhanmondi</title>
+    <link rel="stylesheet" href="./styel.css">
+</head>
+
+<body>
+    
+    <header class="site-header" id="siteHeader">
+        <div class="container header-inner">
+            <a class="brand" href="#home" aria-label="Zen home">
+                <span class="brand-mark">ZEN</span>
+                <span class="brand-sub">Cafe &amp; Restaurant</span>
+            </a>
+
+            <nav class="nav" id="nav" aria-label="Main navigation">
+                <a class="nav-link" href="#home">Home</a>
+                <a class="nav-link" href="#menu">Menu</a>
+                <a class="nav-link" href="#about">About</a>
+                <a class="nav-link" href="#gallery">Gallery</a>
+                <a class="nav-link" href="#contact">Contact</a>
+            </nav>
+
+            <div class="header-actions">
+                <button class="cart-btn" id="cartOpen" type="button" aria-label="Open cart">
+                    <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.8"
+                        stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                        <path d="M6 7h12l-1 13H7L6 7z"></path>
+                        <path d="M9 7a3 3 0 0 1 6 0"></path>
+                    </svg>
+                    <span class="cart-count" id="cartCount">0</span>
+                </button>
+                <button class="nav-toggle" id="navToggle" type="button" aria-label="Toggle navigation"
+                    aria-expanded="false" aria-controls="nav">
+                    <span></span><span></span><span></span>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <main>
+        <section class="hero" id="home">
+            <div class="container hero-content">
+                <p class="eyebrow">Rangs Fortune Square &middot; Dhanmondi</p>
+                <h1>Where the <em>forest</em> meets the table</h1>
+                <p class="hero-text">Boho interiors, slow brunches, wood-fired comfort and coffee that makes you stay a
+                    little longer.</p>
+                <div class="hero-actions">
+                    <a class="btn btn--gold" href="#menu">Order Now</a>
+                    <a class="btn btn--outline" href="#contact">Reserve a Table</a>
+                </div>
+                <div class="hero-picks" id="heroPicks">
+                    <span class="hero-picks-label">Quick order:</span>
+                    <button type="button" data-quick="brunch">🍳 Brunch</button>
+                    <button type="button" data-quick="bites">🍔 Burgers</button>
+                    <button type="button" data-quick="pasta">🍝 Pasta</button>
+                    <button type="button" data-quick="coffee">☕ Coffee</button>
+                </div>
+                <ul class="hero-stats">
+                    <li><strong>10AM &ndash; 12AM</strong><span>Open daily</span></li>
+                    <li><strong>60+</strong><span>Dishes &amp; drinks</span></li>
+                    <li><strong>Boho</strong><span>Garden-style dining</span></li>
+                </ul>
+            </div>
+        </section>
+
+        <section class="strip" aria-label="Highlights">
+            <div class="container strip-grid">
+                <div class="strip-item">
+                    <h3>Brunch All Day</h3>
+                    <p>Eggs Benedict, Shakshuka and more.</p>
+                </div>
+                <div class="strip-item">
+                    <h3>From the Fire Pan</h3>
+                    <p>Pasta cooked fresh to order.</p>
+                </div>
+                <div class="strip-item">
+                    <h3>House of Zen Premium</h3>
+                    <p>Lobster Thermidor &amp; Filet Mignon.</p>
+                </div>
+                <div class="strip-item">
+                    <h3>Barista Coffee</h3>
+                    <p>Espresso, lattes and flavoured specials.</p>
+                </div>
+            </div>
+        </section>
+
+        <section class="section menu" id="menu">
+            <div class="container">
+                <div class="section-head reveal">
+                    <p class="eyebrow">Our Menu</p>
+                    <h2>Order from <em>Zen</em></h2>
+                    <p class="section-sub">Add your favourites to the cart. Prices are exclusive of VAT, service charges
+                        and SD.</p>
+                </div>
+
+                <div class="menu-tools reveal">
+                    <input class="search" id="menuSearch" type="search"
+                        placeholder="Search dishes, e.g. prawn, latte, burger" aria-label="Search the menu">
+                </div>
+
+                <div class="tabs" id="menuTabs" role="group" aria-label="Menu categories"></div>
+
+                <div class="menu-grid-wrap" id="menuGrid"></div>
+            </div>
+        </section>
+
+        <section class="section about" id="about">
+            <div class="container about-grid">
+                <div class="about-media reveal">
+                    <img class="about-img" src="images/zen-interior-2.jpg" alt="Zen dining hall with fringe lamps"
+                        loading="lazy">
+                </div>
+                <div class="about-text reveal">
+                    <p class="eyebrow">Our Story</p>
+                    <h2>A calm corner in the <em>heart of Dhanmondi</em></h2>
+                    <p>Zen opened in 2023 with one idea: a place that feels like a quiet garden, even when the city
+                        outside is loud. Woven textures, warm light and plants set the mood. The kitchen does the rest,
+                        with continental favourites, fusion plates and comfort food.</p>
+                    <ul class="about-points">
+                        <li>Boho-themed interior with indoor greenery</li>
+                        <li>Continental, fusion and pan-grilled specialities</li>
+                        <li>Great for brunch, coffee dates and group dinners</li>
+                    </ul>
+                    <a class="btn btn--gold" href="#menu">Explore the Menu</a>
+                </div>
+            </div>
+        </section>
+
+        <section class="section gallery" id="gallery">
+            <div class="container">
+                <div class="section-head reveal">
+                    <p class="eyebrow">Gallery</p>
+                    <h2>A taste of the <em>atmosphere</em></h2>
+                </div>
+                <div class="gallery-grid">
+                    <figure class="gallery-item gallery-item--tall reveal"><img src="images/zen-interior-1.jpg"
+                            alt="Wicker-ceiling dining corner" loading="lazy"></figure>
+                    <figure class="gallery-item reveal"><img src="images/zen-wings.jpg"
+                            alt="Glazed chicken wings with sesame" loading="lazy"></figure>
+                    <figure class="gallery-item reveal"><img src="images/zen-fried-bites.jpg"
+                            alt="Crispy bites in fry baskets" loading="lazy"></figure>
+                    <figure class="gallery-item reveal"><img src="images/zen-fish-chips.jpg"
+                            alt="Fish and chips with tartar sauce" loading="lazy"></figure>
+                    <figure class="gallery-item gallery-item--wide reveal"><img src="images/zen-interior-3.jpg"
+                            alt="Zen main dining hall" loading="lazy"></figure>
+                </div>
+            </div>
+        </section>
+
+        <section class="section contact" id="contact">
+            <div class="container contact-grid">
+                <div class="contact-info reveal">
+                    <p class="eyebrow">Contact</p>
+                    <h2>Visit or <em>reserve</em></h2>
+                    <ul class="info-list">
+                        <li class="info-item">
+                            <h4>Address</h4>
+                            <p>3rd Floor, Rangs Fortune Square, Plot 32, Road 2, Dhanmondi, Dhaka 1205</p>
+                        </li>
+                        <li class="info-item">
+                            <h4>Opening Hours</h4>
+                            <p>Every day, 10 AM &ndash; 12 AM</p>
+                        </li>
+                        <li class="info-item" id="phoneItem" hidden>
+                            <h4>Phone</h4>
+                            <p id="phoneText"></p>
+                        </li>
+                    </ul>
+                    <a class="btn btn--outline"
+                        href="https://www.google.com/maps/search/?api=1&query=Zen+Rangs+Fortune+Square+Dhanmondi+Dhaka"
+                        target="_blank" rel="noopener">Get Directions</a>
+                </div>
+
+                <form class="contact-form reveal" id="contactForm" novalidate>
+                    <h3>Send us a message</h3>
+                    <label class="field">
+                        <span>Your name</span>
+                        <input type="text" name="name" autocomplete="name" required>
+                    </label>
+                    <label class="field">
+                        <span>Phone</span>
+                        <input type="tel" name="phone" autocomplete="tel" required>
+                    </label>
+                    <label class="field">
+                        <span>Topic</span>
+                        <select name="topic">
+                            <option>Table reservation</option>
+                            <option>Private event</option>
+                            <option>Feedback</option>
+                            <option>Other</option>
+                        </select>
+                    </label>
+                    <label class="field">
+                        <span>Message</span>
+                        <textarea name="message" rows="4" required></textarea>
+                    </label>
+                    <p class="form-msg" id="contactMsg" role="status"></p>
+                    <button class="btn btn--gold btn--block" type="submit">Send Message</button>
+                </form>
+            </div>
+        </section>
+    </main>
+
+    <footer class="site-footer">
+        <div class="container footer-inner">
+            <div>
+                <span class="brand-mark">ZEN</span>
+                <p>Cafe &amp; Restaurant, Dhanmondi, Dhaka</p>
+            </div>
+            <nav class="footer-nav" aria-label="Footer navigation">
+                <a href="#home">Home</a>
+                <a href="#menu">Menu</a>
+                <a href="#about">About</a>
+                <a href="#gallery">Gallery</a>
+                <a href="#contact">Contact</a>
+            </nav>
+            <p class="footer-copy">&copy; <span id="year"></span> Zen. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <div class="overlay" id="overlay"></div>
+
+    <aside class="cart" id="cart" aria-label="Your cart" aria-hidden="true">
+        <header class="cart-head">
+            <h3>Your Order</h3>
+            <button class="icon-btn" id="cartClose" type="button" aria-label="Close cart">&times;</button>
+        </header>
+        <div class="cart-body" id="cartItems"></div>
+        <footer class="cart-foot">
+            <div class="cart-row"><span>Subtotal</span><strong id="cartSubtotal">Tk 0</strong></div>
+            <p class="cart-note">VAT, service charge and SD are added at billing.</p>
+            <button class="btn btn--gold btn--block" id="checkoutBtn" type="button">Checkout</button>
+            <button class="link-btn" id="clearCart" type="button">Clear cart</button>
+        </footer>
+    </aside>
+
+    <div class="modal" id="checkoutModal" role="dialog" aria-modal="true" aria-labelledby="checkoutTitle"
+        aria-hidden="true">
+        <div class="modal-box">
+            <button class="icon-btn modal-close" id="checkoutClose" type="button" aria-label="Close">&times;</button>
+
+            <form id="checkoutForm" novalidate>
+                <h3 id="checkoutTitle">Confirm your order</h3>
+                <p class="modal-total">Subtotal: <strong id="checkoutTotal">Tk 0</strong></p>
+                <label class="field">
+                    <span>Your name</span>
+                    <input type="text" name="name" autocomplete="name" required>
+                </label>
+                <label class="field">
+                    <span>Phone</span>
+                    <input type="tel" name="phone" autocomplete="tel" required>
+                </label>
+                <label class="field">
+                    <span>Order type</span>
+                    <select name="type" id="orderType">
+                        <option value="dinein">Dine-in</option>
+                        <option value="takeaway">Takeaway</option>
+                        <option value="delivery">Delivery</option>
+                    </select>
+                </label>
+                <label class="field" id="addressField" hidden>
+                    <span>Delivery address</span>
+                    <textarea name="address" rows="2"></textarea>
+                </label>
+                <label class="field">
+                    <span>Notes (optional)</span>
+                    <textarea name="notes" rows="2"></textarea>
+                </label>
+                <p class="form-msg form-msg--error" id="checkoutError" role="alert"></p>
+                <button class="btn btn--gold btn--block" type="submit">Place Order</button>
+            </form>
+
+            <div class="order-done" id="orderDone" hidden>
+                <div class="done-icon" aria-hidden="true">&#10003;</div>
+                <h3>Thank you, <span id="doneName"></span>!</h3>
+                <p>Your order <strong id="doneId"></strong> has been received.</p>
+                <ul class="done-list" id="doneList"></ul>
+                <p class="done-total">Subtotal: <strong id="doneTotal"></strong></p>
+                <button class="btn btn--outline btn--block" id="doneClose" type="button">Back to menu</button>
+            </div>
+        </div>
+    </div>
+
+    <button class="order-bar" id="orderBar" type="button" hidden>
+        <span id="orderBarCount">0 items</span>
+        <strong id="orderBarTotal">Tk 0</strong>
+        <span>View Order &rarr;</span>
+    </button>
+
+    <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+    <script src="./app.js"></script>
+</body>
+
+</html>
